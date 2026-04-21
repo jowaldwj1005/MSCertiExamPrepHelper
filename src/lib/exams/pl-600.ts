@@ -1,0 +1,77 @@
+import type { ExamConfig } from '@/types/exam';
+
+export const PL600_CONFIG: ExamConfig = {
+  id: 'pl-600',
+  name: 'PL-600',
+  fullName: 'Microsoft Power Platform Solution Architect',
+  provider: 'Microsoft',
+  durationMinutes: 100,
+  questionRange: { min: 40, max: 60 },
+  passingScore: 700,
+  maxScore: 1000,
+  retireDate: '2026-06-30',
+  msLearnUrl: 'https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-600/',
+  studyGuideUrl: 'https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-600',
+  skillAreas: [
+    {
+      id: 'pl600-envisioning',
+      name: 'Perform solution envisioning and requirement analyses',
+      weight: { min: 35, max: 40 },
+      subtopics: [
+        'Evaluate business requirements and constraints',
+        'Identify stakeholders and gather requirements',
+        'Recommend high-level solution design',
+        'Evaluate current environment and workloads',
+        'Plan licensing strategy',
+        'Identify compliance and governance requirements',
+      ],
+      searchTerms: [
+        'Power Platform solution envisioning',
+        'requirements analysis',
+        'solution architecture',
+        'PL-600 licensing',
+      ],
+    },
+    {
+      id: 'pl600-architect',
+      name: 'Architect a solution',
+      weight: { min: 40, max: 45 },
+      subtopics: [
+        'Design data model in Dataverse',
+        'Design security model',
+        'Design Power Apps (model-driven, canvas)',
+        'Design Power Automate cloud flows',
+        'Design integrations with external systems',
+        'Design Dynamics 365 components',
+        'Plan application lifecycle management (ALM)',
+        'Design analytics and reporting',
+      ],
+      searchTerms: [
+        'Power Platform architecture',
+        'Dataverse data model',
+        'Power Apps design',
+        'Power Automate architecture',
+        'Dynamics 365 integration',
+      ],
+    },
+    {
+      id: 'pl600-implement',
+      name: 'Implement the solution',
+      weight: { min: 15, max: 20 },
+      subtopics: [
+        'Configure Power Platform environments',
+        'Manage solution deployment',
+        'Implement data migration strategy',
+        'Establish governance framework',
+        'Support change management and adoption',
+        'Validate and test the solution',
+      ],
+      searchTerms: [
+        'Power Platform deployment',
+        'ALM implementation',
+        'governance framework',
+        'data migration Power Platform',
+      ],
+    },
+  ],
+};
